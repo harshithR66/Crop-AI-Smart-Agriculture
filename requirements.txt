@@ -8,3 +8,4 @@ joblib
 requests
 matplotlib
 seaborn
+mysql-connector-python
