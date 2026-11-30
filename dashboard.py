@@ -17,7 +17,7 @@ st.set_page_config(
 )
 
 # Set CROP_API_URL when the backend is hosted somewhere other than your laptop.
-API_URL = os.environ.get("CROP_API_URL", "http://127.0.0.1:8000/predict")
+API_URL = os.environ.get("CROP_API_URL","http://127.0.0.1:8000/predict")
 
 
 # ---------------------------------
