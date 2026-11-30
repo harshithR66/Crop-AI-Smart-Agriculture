@@ -9,3 +9,4 @@ matplotlib
 seaborn
 mysql-connector-python
 plotly
+mysql-connector-python
