@@ -1,4 +1,5 @@
 fastapi
+unicorn
 streamlit>=1.36
 pandas
 numpy
@@ -9,4 +10,3 @@ matplotlib
 seaborn
 mysql-connector-python
 plotly
-mysql-connector-python
