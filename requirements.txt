@@ -1,6 +1,5 @@
 fastapi
-uvicorn
-streamlit
+streamlit>=1.36
 pandas
 numpy
 scikit-learn==1.7.2
@@ -9,3 +8,4 @@ requests
 matplotlib
 seaborn
 mysql-connector-python
+plotly
