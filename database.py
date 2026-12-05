@@ -6,7 +6,6 @@ from mysql.connector import Error
 BASE_DIR = Path(__file__).resolve().parent
 CA_FILE = BASE_DIR / "ca.pem"
 
-
 def get_db_connection():
     try:
         host = os.getenv("DB_HOST", "localhost")
